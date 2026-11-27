@@ -1,0 +1,4 @@
+out/
+research/
+*.tar.gz
+__pycache__/

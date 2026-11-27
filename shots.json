@@ -1,0 +1,6 @@
+[
+  { "file": "1-board.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 }, "note": "cover: full board, 18 checked deals" },
+  { "file": "2-filtered.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 }, "note": "Walmart + 40% off filters active, 3 results" },
+  { "file": "3-detail.jpg", "path": "#/deal/airpods-pro-3", "viewport": { "width": 1280, "height": 800 }, "note": "single deal with verdict, source and check time" },
+  { "file": "4-phone.jpg", "path": "#/", "viewport": { "width": 390, "height": 844 }, "note": "phone layout, Audio category active" }
+]
